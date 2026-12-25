@@ -129,8 +129,91 @@
   font-weight: 800;
 }
 
+.christmas-price {
+  gap: 16px;
+}
+
+.christmas-price > div {
+  display: grid;
+  gap: 4px;
+}
+
+.original-price {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: line-through;
+}
+
+.christmas-price strong {
+  color: #bd203a;
+}
+
+.price-details {
+  justify-items: end;
+  text-align: right;
+}
+
+.christmas-discount {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #dff5dd;
+  color: #176237;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.christmas-course-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 18px;
+  background: linear-gradient(105deg, #07533b, #b31f38 58%, #7a1e2c);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.christmas-course-banner strong {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #fff4bd;
+  color: #7e1d2d;
+  font-size: 12px;
+}
+
+.christmas-course-banner::before,
+.christmas-course-banner::after {
+  content: "✦";
+  color: #ffe887;
+  animation: christmas-twinkle 1.8s ease-in-out infinite alternate;
+}
+
+.christmas-course-banner::after { animation-delay: 0.9s; }
+
+@keyframes christmas-twinkle {
+  from { opacity: 0.35; transform: scale(0.7) rotate(0deg); }
+  to { opacity: 1; transform: scale(1.2) rotate(30deg); }
+}
+
 .level-card:nth-child(n+2) .course-price {
   border-color: rgba(255, 255, 255, 0.24);
+}
+
+.level-card:nth-child(n+2) .original-price {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.level-card:nth-child(n+2) .christmas-price strong {
+  color: #fff;
+}
+
+.level-card:nth-child(n+2) .christmas-discount {
+  background: #f8d55d;
+  color: #592210;
 }
 
 .course-cta {
